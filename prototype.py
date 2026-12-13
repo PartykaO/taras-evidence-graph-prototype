@@ -100,6 +100,17 @@ def main():
     if a.n<1: p.error('--n must be positive')
     a.out.mkdir(parents=True,exist_ok=True); cases,report=run(a.n,a.seed)
     payload=dict(synthetic=True,seed=a.seed,n=a.n,prior=PRIOR,epsilon=EPS,metrics=report,cases=cases)
+    map_path=Path(__file__).resolve().parent/'maps'/'Ukraine.geojson'
+    if map_path.is_file():
+        geo=json.loads(map_path.read_text(encoding='utf-8'))
+        # Region allocation is randomly shuffled, independent of all observations and labels.
+        regions=list(range(len(geo['features'])))
+        if regions:
+            ids=list(range(len(cases)))
+            random.Random(a.seed+9001).shuffle(ids)
+            for pos, i in enumerate(ids):
+                cases[i]['region_index']=regions[pos % len(regions)]
+            payload['ukraine_map']=geo
     (a.out/'results.json').write_text(json.dumps(payload,indent=2),encoding='utf-8')
     with (a.out/'artifacts.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=['scenario','x','y','truth','id','source','value','rel','event_time','time_radius','capture_time','distance','space_radius','semantic','linked']);w.writeheader()
