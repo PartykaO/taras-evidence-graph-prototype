@@ -1,0 +1,4637 @@
+{
+  "version": 1,
+  "synthetic": true,
+  "prior": 0.35,
+  "groups": [
+    {
+      "id": "GNSS",
+      "p0": 0.22,
+      "p1": 0.8
+    },
+    {
+      "id": "WiFi",
+      "p0": 0.28,
+      "p1": 0.76
+    },
+    {
+      "id": "Bluetooth",
+      "p0": 0.32,
+      "p1": 0.7
+    },
+    {
+      "id": "App",
+      "p0": 0.25,
+      "p1": 0.82
+    }
+  ],
+  "cells": [
+    {
+      "id": "C01",
+      "lat": 49.65,
+      "lon": 23.75,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 23,
+          "capture_min": 28,
+          "time_uncertainty_min": 5,
+          "major_m": 1634,
+          "minor_m": 763
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 35,
+          "capture_min": 57,
+          "time_uncertainty_min": 5,
+          "major_m": 1782,
+          "minor_m": 678
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 64,
+          "capture_min": 87,
+          "time_uncertainty_min": 6,
+          "major_m": 1143,
+          "minor_m": 851
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 79,
+          "capture_min": 93,
+          "time_uncertainty_min": 6,
+          "major_m": 1613,
+          "minor_m": 607
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 111,
+          "capture_min": 117,
+          "time_uncertainty_min": 7,
+          "major_m": 1156,
+          "minor_m": 727
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 119,
+          "capture_min": 142,
+          "time_uncertainty_min": 7,
+          "major_m": 1521,
+          "minor_m": 840
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 156,
+          "capture_min": 158,
+          "time_uncertainty_min": 8,
+          "major_m": 1609,
+          "minor_m": 730
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 169,
+          "capture_min": 175,
+          "time_uncertainty_min": 8,
+          "major_m": 1388,
+          "minor_m": 684
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "lat": 49.65,
+      "lon": 23.792,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 20,
+          "capture_min": 21,
+          "time_uncertainty_min": 5,
+          "major_m": 1701,
+          "minor_m": 617
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 46,
+          "time_uncertainty_min": 5,
+          "major_m": 1382,
+          "minor_m": 916
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 91,
+          "time_uncertainty_min": 6,
+          "major_m": 1685,
+          "minor_m": 886
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 79,
+          "capture_min": 82,
+          "time_uncertainty_min": 6,
+          "major_m": 1325,
+          "minor_m": 795
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 111,
+          "capture_min": 128,
+          "time_uncertainty_min": 7,
+          "major_m": 1249,
+          "minor_m": 724
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 146,
+          "time_uncertainty_min": 7,
+          "major_m": 1481,
+          "minor_m": 708
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 161,
+          "time_uncertainty_min": 8,
+          "major_m": 1103,
+          "minor_m": 895
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 180,
+          "time_uncertainty_min": 8,
+          "major_m": 1615,
+          "minor_m": 860
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "lat": 49.65,
+      "lon": 23.834,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 18,
+          "time_uncertainty_min": 5,
+          "major_m": 1783,
+          "minor_m": 679
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 33,
+          "capture_min": 54,
+          "time_uncertainty_min": 5,
+          "major_m": 1784,
+          "minor_m": 826
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 86,
+          "time_uncertainty_min": 6,
+          "major_m": 1519,
+          "minor_m": 888
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 104,
+          "time_uncertainty_min": 6,
+          "major_m": 1357,
+          "minor_m": 694
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 106,
+          "capture_min": 126,
+          "time_uncertainty_min": 7,
+          "major_m": 1257,
+          "minor_m": 658
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 142,
+          "time_uncertainty_min": 7,
+          "major_m": 1736,
+          "minor_m": 698
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 157,
+          "capture_min": 160,
+          "time_uncertainty_min": 8,
+          "major_m": 1309,
+          "minor_m": 733
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 170,
+          "capture_min": 197,
+          "time_uncertainty_min": 8,
+          "major_m": 1604,
+          "minor_m": 858
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "lat": 49.65,
+      "lon": 23.876,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 36,
+          "time_uncertainty_min": 5,
+          "major_m": 1151,
+          "minor_m": 812
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 32,
+          "capture_min": 60,
+          "time_uncertainty_min": 5,
+          "major_m": 1256,
+          "minor_m": 791
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 75,
+          "time_uncertainty_min": 6,
+          "major_m": 1469,
+          "minor_m": 761
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 80,
+          "capture_min": 102,
+          "time_uncertainty_min": 6,
+          "major_m": 1613,
+          "minor_m": 929
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 107,
+          "capture_min": 112,
+          "time_uncertainty_min": 7,
+          "major_m": 1505,
+          "minor_m": 849
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 124,
+          "capture_min": 141,
+          "time_uncertainty_min": 7,
+          "major_m": 1431,
+          "minor_m": 879
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 157,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1654,
+          "minor_m": 906
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 166,
+          "capture_min": 170,
+          "time_uncertainty_min": 8,
+          "major_m": 1616,
+          "minor_m": 676
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "lat": 49.65,
+      "lon": 23.918,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 20,
+          "capture_min": 39,
+          "time_uncertainty_min": 5,
+          "major_m": 1159,
+          "minor_m": 920
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 32,
+          "capture_min": 36,
+          "time_uncertainty_min": 5,
+          "major_m": 1395,
+          "minor_m": 873
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 67,
+          "time_uncertainty_min": 6,
+          "major_m": 1393,
+          "minor_m": 928
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 73,
+          "capture_min": 96,
+          "time_uncertainty_min": 6,
+          "major_m": 1294,
+          "minor_m": 948
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 108,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1455,
+          "minor_m": 604
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 125,
+          "capture_min": 152,
+          "time_uncertainty_min": 7,
+          "major_m": 1281,
+          "minor_m": 852
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 153,
+          "capture_min": 169,
+          "time_uncertainty_min": 8,
+          "major_m": 1435,
+          "minor_m": 787
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 165,
+          "capture_min": 191,
+          "time_uncertainty_min": 8,
+          "major_m": 1117,
+          "minor_m": 891
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "lat": 49.65,
+      "lon": 23.96,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 37,
+          "time_uncertainty_min": 5,
+          "major_m": 1534,
+          "minor_m": 707
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 33,
+          "capture_min": 37,
+          "time_uncertainty_min": 5,
+          "major_m": 1451,
+          "minor_m": 886
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 62,
+          "capture_min": 85,
+          "time_uncertainty_min": 6,
+          "major_m": 1118,
+          "minor_m": 765
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 72,
+          "capture_min": 73,
+          "time_uncertainty_min": 6,
+          "major_m": 1174,
+          "minor_m": 697
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 107,
+          "capture_min": 119,
+          "time_uncertainty_min": 7,
+          "major_m": 1192,
+          "minor_m": 778
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 117,
+          "capture_min": 142,
+          "time_uncertainty_min": 7,
+          "major_m": 1456,
+          "minor_m": 946
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 180,
+          "time_uncertainty_min": 8,
+          "major_m": 1201,
+          "minor_m": 825
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 190,
+          "time_uncertainty_min": 8,
+          "major_m": 1193,
+          "minor_m": 755
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "lat": 49.65,
+      "lon": 24.002,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 19,
+          "capture_min": 41,
+          "time_uncertainty_min": 5,
+          "major_m": 1190,
+          "minor_m": 669
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 34,
+          "time_uncertainty_min": 5,
+          "major_m": 1534,
+          "minor_m": 920
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 61,
+          "capture_min": 88,
+          "time_uncertainty_min": 6,
+          "major_m": 1690,
+          "minor_m": 711
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 74,
+          "capture_min": 97,
+          "time_uncertainty_min": 6,
+          "major_m": 1260,
+          "minor_m": 831
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 117,
+          "time_uncertainty_min": 7,
+          "major_m": 1574,
+          "minor_m": 686
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 120,
+          "capture_min": 122,
+          "time_uncertainty_min": 7,
+          "major_m": 1232,
+          "minor_m": 616
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 158,
+          "capture_min": 164,
+          "time_uncertainty_min": 8,
+          "major_m": 1661,
+          "minor_m": 774
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 170,
+          "time_uncertainty_min": 8,
+          "major_m": 1201,
+          "minor_m": 852
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "lat": 49.65,
+      "lon": 24.044,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 34,
+          "time_uncertainty_min": 5,
+          "major_m": 1565,
+          "minor_m": 887
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 44,
+          "time_uncertainty_min": 5,
+          "major_m": 1591,
+          "minor_m": 625
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 65,
+          "time_uncertainty_min": 6,
+          "major_m": 1666,
+          "minor_m": 600
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 79,
+          "capture_min": 93,
+          "time_uncertainty_min": 6,
+          "major_m": 1366,
+          "minor_m": 910
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 107,
+          "capture_min": 110,
+          "time_uncertainty_min": 7,
+          "major_m": 1513,
+          "minor_m": 815
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 122,
+          "capture_min": 149,
+          "time_uncertainty_min": 7,
+          "major_m": 1213,
+          "minor_m": 808
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 158,
+          "capture_min": 179,
+          "time_uncertainty_min": 8,
+          "major_m": 1164,
+          "minor_m": 695
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 173,
+          "time_uncertainty_min": 8,
+          "major_m": 1120,
+          "minor_m": 687
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "lat": 49.677,
+      "lon": 23.75,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 27,
+          "time_uncertainty_min": 5,
+          "major_m": 1551,
+          "minor_m": 617
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 32,
+          "capture_min": 48,
+          "time_uncertainty_min": 5,
+          "major_m": 1791,
+          "minor_m": 751
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 64,
+          "capture_min": 71,
+          "time_uncertainty_min": 6,
+          "major_m": 1607,
+          "minor_m": 907
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 78,
+          "time_uncertainty_min": 6,
+          "major_m": 1267,
+          "minor_m": 891
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 114,
+          "time_uncertainty_min": 7,
+          "major_m": 1557,
+          "minor_m": 936
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 139,
+          "time_uncertainty_min": 7,
+          "major_m": 1635,
+          "minor_m": 654
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 155,
+          "time_uncertainty_min": 8,
+          "major_m": 1502,
+          "minor_m": 726
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 181,
+          "time_uncertainty_min": 8,
+          "major_m": 1574,
+          "minor_m": 935
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "lat": 49.677,
+      "lon": 23.792,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 32,
+          "time_uncertainty_min": 5,
+          "major_m": 1101,
+          "minor_m": 691
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 32,
+          "capture_min": 49,
+          "time_uncertainty_min": 5,
+          "major_m": 1755,
+          "minor_m": 909
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 87,
+          "time_uncertainty_min": 6,
+          "major_m": 1665,
+          "minor_m": 852
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 98,
+          "time_uncertainty_min": 6,
+          "major_m": 1425,
+          "minor_m": 913
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 113,
+          "capture_min": 128,
+          "time_uncertainty_min": 7,
+          "major_m": 1236,
+          "minor_m": 768
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 150,
+          "time_uncertainty_min": 7,
+          "major_m": 1358,
+          "minor_m": 648
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 156,
+          "capture_min": 174,
+          "time_uncertainty_min": 8,
+          "major_m": 1374,
+          "minor_m": 937
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 186,
+          "time_uncertainty_min": 8,
+          "major_m": 1299,
+          "minor_m": 930
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "lat": 49.677,
+      "lon": 23.834,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 20,
+          "time_uncertainty_min": 5,
+          "major_m": 1377,
+          "minor_m": 725
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 37,
+          "time_uncertainty_min": 5,
+          "major_m": 1485,
+          "minor_m": 672
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 74,
+          "time_uncertainty_min": 6,
+          "major_m": 1556,
+          "minor_m": 802
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 84,
+          "time_uncertainty_min": 6,
+          "major_m": 1502,
+          "minor_m": 685
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 109,
+          "capture_min": 134,
+          "time_uncertainty_min": 7,
+          "major_m": 1358,
+          "minor_m": 946
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 122,
+          "capture_min": 139,
+          "time_uncertainty_min": 7,
+          "major_m": 1789,
+          "minor_m": 809
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 157,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1167,
+          "minor_m": 739
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 172,
+          "time_uncertainty_min": 8,
+          "major_m": 1781,
+          "minor_m": 771
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "lat": 49.677,
+      "lon": 23.876,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 20,
+          "time_uncertainty_min": 5,
+          "major_m": 1375,
+          "minor_m": 854
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 31,
+          "time_uncertainty_min": 5,
+          "major_m": 1537,
+          "minor_m": 672
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 61,
+          "capture_min": 66,
+          "time_uncertainty_min": 6,
+          "major_m": 1791,
+          "minor_m": 648
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 77,
+          "time_uncertainty_min": 6,
+          "major_m": 1455,
+          "minor_m": 731
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 105,
+          "capture_min": 112,
+          "time_uncertainty_min": 7,
+          "major_m": 1408,
+          "minor_m": 853
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 135,
+          "time_uncertainty_min": 7,
+          "major_m": 1304,
+          "minor_m": 814
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 156,
+          "capture_min": 169,
+          "time_uncertainty_min": 8,
+          "major_m": 1732,
+          "minor_m": 645
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 180,
+          "time_uncertainty_min": 8,
+          "major_m": 1755,
+          "minor_m": 775
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "lat": 49.677,
+      "lon": 23.918,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 22,
+          "time_uncertainty_min": 5,
+          "major_m": 1627,
+          "minor_m": 889
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1634,
+          "minor_m": 774
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 66,
+          "time_uncertainty_min": 6,
+          "major_m": 1236,
+          "minor_m": 659
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 74,
+          "capture_min": 100,
+          "time_uncertainty_min": 6,
+          "major_m": 1397,
+          "minor_m": 785
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 106,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1365,
+          "minor_m": 752
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 124,
+          "capture_min": 125,
+          "time_uncertainty_min": 7,
+          "major_m": 1542,
+          "minor_m": 774
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1148,
+          "minor_m": 847
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 183,
+          "time_uncertainty_min": 8,
+          "major_m": 1372,
+          "minor_m": 837
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "lat": 49.677,
+      "lon": 23.96,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 23,
+          "capture_min": 26,
+          "time_uncertainty_min": 5,
+          "major_m": 1106,
+          "minor_m": 811
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1646,
+          "minor_m": 946
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 72,
+          "time_uncertainty_min": 6,
+          "major_m": 1357,
+          "minor_m": 769
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 73,
+          "capture_min": 82,
+          "time_uncertainty_min": 6,
+          "major_m": 1346,
+          "minor_m": 643
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 109,
+          "capture_min": 122,
+          "time_uncertainty_min": 7,
+          "major_m": 1657,
+          "minor_m": 685
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 121,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1770,
+          "minor_m": 728
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 161,
+          "time_uncertainty_min": 8,
+          "major_m": 1537,
+          "minor_m": 647
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 166,
+          "capture_min": 192,
+          "time_uncertainty_min": 8,
+          "major_m": 1283,
+          "minor_m": 906
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "lat": 49.677,
+      "lon": 24.002,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 42,
+          "time_uncertainty_min": 5,
+          "major_m": 1552,
+          "minor_m": 816
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 31,
+          "capture_min": 43,
+          "time_uncertainty_min": 5,
+          "major_m": 1446,
+          "minor_m": 904
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 62,
+          "capture_min": 88,
+          "time_uncertainty_min": 6,
+          "major_m": 1283,
+          "minor_m": 752
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 96,
+          "time_uncertainty_min": 6,
+          "major_m": 1513,
+          "minor_m": 738
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 109,
+          "capture_min": 118,
+          "time_uncertainty_min": 7,
+          "major_m": 1463,
+          "minor_m": 840
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 122,
+          "capture_min": 130,
+          "time_uncertainty_min": 7,
+          "major_m": 1794,
+          "minor_m": 882
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 177,
+          "time_uncertainty_min": 8,
+          "major_m": 1628,
+          "minor_m": 625
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 165,
+          "capture_min": 169,
+          "time_uncertainty_min": 8,
+          "major_m": 1283,
+          "minor_m": 883
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "lat": 49.677,
+      "lon": 24.044,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1454,
+          "minor_m": 896
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 33,
+          "time_uncertainty_min": 5,
+          "major_m": 1236,
+          "minor_m": 860
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 81,
+          "time_uncertainty_min": 6,
+          "major_m": 1210,
+          "minor_m": 647
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 100,
+          "time_uncertainty_min": 6,
+          "major_m": 1335,
+          "minor_m": 700
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1738,
+          "minor_m": 613
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 119,
+          "capture_min": 138,
+          "time_uncertainty_min": 7,
+          "major_m": 1231,
+          "minor_m": 727
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 150,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1252,
+          "minor_m": 807
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 167,
+          "capture_min": 190,
+          "time_uncertainty_min": 8,
+          "major_m": 1217,
+          "minor_m": 932
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "lat": 49.704,
+      "lon": 23.75,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 22,
+          "capture_min": 36,
+          "time_uncertainty_min": 5,
+          "major_m": 1632,
+          "minor_m": 607
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 34,
+          "time_uncertainty_min": 5,
+          "major_m": 1113,
+          "minor_m": 791
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 72,
+          "time_uncertainty_min": 6,
+          "major_m": 1333,
+          "minor_m": 619
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 82,
+          "time_uncertainty_min": 6,
+          "major_m": 1428,
+          "minor_m": 736
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 128,
+          "time_uncertainty_min": 7,
+          "major_m": 1314,
+          "minor_m": 703
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 118,
+          "capture_min": 146,
+          "time_uncertainty_min": 7,
+          "major_m": 1594,
+          "minor_m": 898
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 160,
+          "time_uncertainty_min": 8,
+          "major_m": 1760,
+          "minor_m": 702
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 177,
+          "time_uncertainty_min": 8,
+          "major_m": 1229,
+          "minor_m": 788
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "lat": 49.704,
+      "lon": 23.792,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 28,
+          "time_uncertainty_min": 5,
+          "major_m": 1552,
+          "minor_m": 896
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 32,
+          "time_uncertainty_min": 5,
+          "major_m": 1731,
+          "minor_m": 749
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 68,
+          "capture_min": 93,
+          "time_uncertainty_min": 6,
+          "major_m": 1648,
+          "minor_m": 806
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 91,
+          "time_uncertainty_min": 6,
+          "major_m": 1368,
+          "minor_m": 744
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 105,
+          "capture_min": 127,
+          "time_uncertainty_min": 7,
+          "major_m": 1700,
+          "minor_m": 654
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 120,
+          "capture_min": 125,
+          "time_uncertainty_min": 7,
+          "major_m": 1407,
+          "minor_m": 783
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 154,
+          "capture_min": 159,
+          "time_uncertainty_min": 8,
+          "major_m": 1562,
+          "minor_m": 811
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 169,
+          "capture_min": 193,
+          "time_uncertainty_min": 8,
+          "major_m": 1437,
+          "minor_m": 892
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "lat": 49.704,
+      "lon": 23.834,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 20,
+          "capture_min": 39,
+          "time_uncertainty_min": 5,
+          "major_m": 1410,
+          "minor_m": 945
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 56,
+          "time_uncertainty_min": 5,
+          "major_m": 1460,
+          "minor_m": 677
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 61,
+          "capture_min": 64,
+          "time_uncertainty_min": 6,
+          "major_m": 1425,
+          "minor_m": 927
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 73,
+          "capture_min": 94,
+          "time_uncertainty_min": 6,
+          "major_m": 1772,
+          "minor_m": 604
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 107,
+          "capture_min": 130,
+          "time_uncertainty_min": 7,
+          "major_m": 1268,
+          "minor_m": 825
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1561,
+          "minor_m": 884
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 158,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1320,
+          "minor_m": 612
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 175,
+          "time_uncertainty_min": 8,
+          "major_m": 1710,
+          "minor_m": 858
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "lat": 49.704,
+      "lon": 23.876,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 43,
+          "time_uncertainty_min": 5,
+          "major_m": 1696,
+          "minor_m": 793
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 39,
+          "time_uncertainty_min": 5,
+          "major_m": 1721,
+          "minor_m": 885
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 72,
+          "time_uncertainty_min": 6,
+          "major_m": 1660,
+          "minor_m": 929
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 74,
+          "capture_min": 94,
+          "time_uncertainty_min": 6,
+          "major_m": 1311,
+          "minor_m": 819
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 111,
+          "capture_min": 127,
+          "time_uncertainty_min": 7,
+          "major_m": 1748,
+          "minor_m": 776
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 122,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1143,
+          "minor_m": 653
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 155,
+          "capture_min": 168,
+          "time_uncertainty_min": 8,
+          "major_m": 1490,
+          "minor_m": 866
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 171,
+          "time_uncertainty_min": 8,
+          "major_m": 1642,
+          "minor_m": 667
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "lat": 49.704,
+      "lon": 23.918,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 25,
+          "time_uncertainty_min": 5,
+          "major_m": 1582,
+          "minor_m": 717
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 45,
+          "time_uncertainty_min": 5,
+          "major_m": 1190,
+          "minor_m": 932
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 66,
+          "capture_min": 66,
+          "time_uncertainty_min": 6,
+          "major_m": 1109,
+          "minor_m": 744
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 97,
+          "time_uncertainty_min": 6,
+          "major_m": 1718,
+          "minor_m": 664
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 106,
+          "capture_min": 122,
+          "time_uncertainty_min": 7,
+          "major_m": 1348,
+          "minor_m": 681
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 117,
+          "capture_min": 138,
+          "time_uncertainty_min": 7,
+          "major_m": 1457,
+          "minor_m": 665
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 156,
+          "capture_min": 157,
+          "time_uncertainty_min": 8,
+          "major_m": 1748,
+          "minor_m": 937
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 172,
+          "time_uncertainty_min": 8,
+          "major_m": 1779,
+          "minor_m": 695
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "lat": 49.704,
+      "lon": 23.96,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 31,
+          "time_uncertainty_min": 5,
+          "major_m": 1758,
+          "minor_m": 862
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 51,
+          "time_uncertainty_min": 5,
+          "major_m": 1373,
+          "minor_m": 622
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 62,
+          "capture_min": 75,
+          "time_uncertainty_min": 6,
+          "major_m": 1727,
+          "minor_m": 894
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 80,
+          "capture_min": 83,
+          "time_uncertainty_min": 6,
+          "major_m": 1493,
+          "minor_m": 633
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 111,
+          "capture_min": 125,
+          "time_uncertainty_min": 7,
+          "major_m": 1744,
+          "minor_m": 680
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 145,
+          "time_uncertainty_min": 7,
+          "major_m": 1419,
+          "minor_m": 690
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 155,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1655,
+          "minor_m": 894
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 182,
+          "time_uncertainty_min": 8,
+          "major_m": 1361,
+          "minor_m": 926
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "lat": 49.704,
+      "lon": 24.002,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 24,
+          "time_uncertainty_min": 5,
+          "major_m": 1496,
+          "minor_m": 697
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 45,
+          "time_uncertainty_min": 5,
+          "major_m": 1366,
+          "minor_m": 664
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 60,
+          "capture_min": 85,
+          "time_uncertainty_min": 6,
+          "major_m": 1678,
+          "minor_m": 801
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 88,
+          "time_uncertainty_min": 6,
+          "major_m": 1758,
+          "minor_m": 909
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 105,
+          "capture_min": 128,
+          "time_uncertainty_min": 7,
+          "major_m": 1315,
+          "minor_m": 880
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 120,
+          "capture_min": 135,
+          "time_uncertainty_min": 7,
+          "major_m": 1196,
+          "minor_m": 650
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 153,
+          "capture_min": 179,
+          "time_uncertainty_min": 8,
+          "major_m": 1434,
+          "minor_m": 914
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 165,
+          "capture_min": 190,
+          "time_uncertainty_min": 8,
+          "major_m": 1581,
+          "minor_m": 873
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "lat": 49.704,
+      "lon": 24.044,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 15,
+          "capture_min": 38,
+          "time_uncertainty_min": 5,
+          "major_m": 1410,
+          "minor_m": 620
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 56,
+          "time_uncertainty_min": 5,
+          "major_m": 1251,
+          "minor_m": 693
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 62,
+          "capture_min": 89,
+          "time_uncertainty_min": 6,
+          "major_m": 1346,
+          "minor_m": 888
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 80,
+          "capture_min": 92,
+          "time_uncertainty_min": 6,
+          "major_m": 1706,
+          "minor_m": 649
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 111,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1518,
+          "minor_m": 698
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 138,
+          "time_uncertainty_min": 7,
+          "major_m": 1648,
+          "minor_m": 836
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 156,
+          "capture_min": 171,
+          "time_uncertainty_min": 8,
+          "major_m": 1706,
+          "minor_m": 676
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 165,
+          "capture_min": 172,
+          "time_uncertainty_min": 8,
+          "major_m": 1761,
+          "minor_m": 924
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "lat": 49.731,
+      "lon": 23.75,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 17,
+          "time_uncertainty_min": 5,
+          "major_m": 1440,
+          "minor_m": 809
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 56,
+          "time_uncertainty_min": 5,
+          "major_m": 1372,
+          "minor_m": 944
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 75,
+          "time_uncertainty_min": 6,
+          "major_m": 1220,
+          "minor_m": 822
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 73,
+          "capture_min": 93,
+          "time_uncertainty_min": 6,
+          "major_m": 1635,
+          "minor_m": 816
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 120,
+          "time_uncertainty_min": 7,
+          "major_m": 1242,
+          "minor_m": 929
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 119,
+          "capture_min": 133,
+          "time_uncertainty_min": 7,
+          "major_m": 1673,
+          "minor_m": 877
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 162,
+          "time_uncertainty_min": 8,
+          "major_m": 1173,
+          "minor_m": 911
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 166,
+          "capture_min": 182,
+          "time_uncertainty_min": 8,
+          "major_m": 1454,
+          "minor_m": 751
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "lat": 49.731,
+      "lon": 23.792,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 41,
+          "time_uncertainty_min": 5,
+          "major_m": 1171,
+          "minor_m": 619
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 35,
+          "capture_min": 61,
+          "time_uncertainty_min": 5,
+          "major_m": 1134,
+          "minor_m": 718
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 74,
+          "time_uncertainty_min": 6,
+          "major_m": 1494,
+          "minor_m": 850
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 97,
+          "time_uncertainty_min": 6,
+          "major_m": 1441,
+          "minor_m": 679
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 109,
+          "capture_min": 124,
+          "time_uncertainty_min": 7,
+          "major_m": 1277,
+          "minor_m": 913
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 121,
+          "capture_min": 123,
+          "time_uncertainty_min": 7,
+          "major_m": 1412,
+          "minor_m": 671
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 170,
+          "time_uncertainty_min": 8,
+          "major_m": 1292,
+          "minor_m": 759
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 183,
+          "time_uncertainty_min": 8,
+          "major_m": 1128,
+          "minor_m": 862
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "lat": 49.731,
+      "lon": 23.834,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 22,
+          "capture_min": 29,
+          "time_uncertainty_min": 5,
+          "major_m": 1635,
+          "minor_m": 712
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 38,
+          "time_uncertainty_min": 5,
+          "major_m": 1379,
+          "minor_m": 627
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 61,
+          "capture_min": 83,
+          "time_uncertainty_min": 6,
+          "major_m": 1559,
+          "minor_m": 774
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 86,
+          "time_uncertainty_min": 6,
+          "major_m": 1188,
+          "minor_m": 662
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 108,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1740,
+          "minor_m": 918
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 121,
+          "capture_min": 141,
+          "time_uncertainty_min": 7,
+          "major_m": 1133,
+          "minor_m": 916
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 152,
+          "time_uncertainty_min": 8,
+          "major_m": 1715,
+          "minor_m": 936
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 167,
+          "capture_min": 173,
+          "time_uncertainty_min": 8,
+          "major_m": 1349,
+          "minor_m": 830
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "lat": 49.731,
+      "lon": 23.876,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 43,
+          "time_uncertainty_min": 5,
+          "major_m": 1337,
+          "minor_m": 802
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 53,
+          "time_uncertainty_min": 5,
+          "major_m": 1321,
+          "minor_m": 619
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 78,
+          "time_uncertainty_min": 6,
+          "major_m": 1212,
+          "minor_m": 670
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 78,
+          "capture_min": 81,
+          "time_uncertainty_min": 6,
+          "major_m": 1219,
+          "minor_m": 788
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 109,
+          "capture_min": 109,
+          "time_uncertainty_min": 7,
+          "major_m": 1743,
+          "minor_m": 649
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 125,
+          "capture_min": 134,
+          "time_uncertainty_min": 7,
+          "major_m": 1181,
+          "minor_m": 861
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 169,
+          "time_uncertainty_min": 8,
+          "major_m": 1418,
+          "minor_m": 832
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 190,
+          "time_uncertainty_min": 8,
+          "major_m": 1465,
+          "minor_m": 881
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "lat": 49.731,
+      "lon": 23.918,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 42,
+          "time_uncertainty_min": 5,
+          "major_m": 1457,
+          "minor_m": 884
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 28,
+          "time_uncertainty_min": 5,
+          "major_m": 1360,
+          "minor_m": 635
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 89,
+          "time_uncertainty_min": 6,
+          "major_m": 1190,
+          "minor_m": 677
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 80,
+          "capture_min": 105,
+          "time_uncertainty_min": 6,
+          "major_m": 1665,
+          "minor_m": 611
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 108,
+          "capture_min": 117,
+          "time_uncertainty_min": 7,
+          "major_m": 1566,
+          "minor_m": 724
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1599,
+          "minor_m": 860
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 155,
+          "capture_min": 173,
+          "time_uncertainty_min": 8,
+          "major_m": 1665,
+          "minor_m": 778
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 170,
+          "capture_min": 179,
+          "time_uncertainty_min": 8,
+          "major_m": 1348,
+          "minor_m": 933
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "lat": 49.731,
+      "lon": 23.96,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 28,
+          "time_uncertainty_min": 5,
+          "major_m": 1157,
+          "minor_m": 704
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 31,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1659,
+          "minor_m": 882
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 66,
+          "capture_min": 84,
+          "time_uncertainty_min": 6,
+          "major_m": 1406,
+          "minor_m": 873
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 78,
+          "capture_min": 91,
+          "time_uncertainty_min": 6,
+          "major_m": 1101,
+          "minor_m": 949
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 113,
+          "time_uncertainty_min": 7,
+          "major_m": 1353,
+          "minor_m": 796
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 121,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1390,
+          "minor_m": 767
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 150,
+          "capture_min": 162,
+          "time_uncertainty_min": 8,
+          "major_m": 1578,
+          "minor_m": 799
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 183,
+          "time_uncertainty_min": 8,
+          "major_m": 1188,
+          "minor_m": 679
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "lat": 49.731,
+      "lon": 24.002,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 19,
+          "capture_min": 35,
+          "time_uncertainty_min": 5,
+          "major_m": 1777,
+          "minor_m": 639
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 33,
+          "time_uncertainty_min": 5,
+          "major_m": 1684,
+          "minor_m": 629
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 62,
+          "capture_min": 82,
+          "time_uncertainty_min": 6,
+          "major_m": 1459,
+          "minor_m": 850
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 81,
+          "time_uncertainty_min": 6,
+          "major_m": 1694,
+          "minor_m": 939
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 111,
+          "capture_min": 122,
+          "time_uncertainty_min": 7,
+          "major_m": 1113,
+          "minor_m": 651
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 122,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1194,
+          "minor_m": 738
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 165,
+          "time_uncertainty_min": 8,
+          "major_m": 1152,
+          "minor_m": 890
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 190,
+          "time_uncertainty_min": 8,
+          "major_m": 1316,
+          "minor_m": 689
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "lat": 49.731,
+      "lon": 24.044,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 16,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1223,
+          "minor_m": 653
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 39,
+          "time_uncertainty_min": 5,
+          "major_m": 1219,
+          "minor_m": 805
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 87,
+          "time_uncertainty_min": 6,
+          "major_m": 1452,
+          "minor_m": 802
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 91,
+          "time_uncertainty_min": 6,
+          "major_m": 1758,
+          "minor_m": 915
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 108,
+          "capture_min": 125,
+          "time_uncertainty_min": 7,
+          "major_m": 1630,
+          "minor_m": 904
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 118,
+          "capture_min": 120,
+          "time_uncertainty_min": 7,
+          "major_m": 1307,
+          "minor_m": 659
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 165,
+          "time_uncertainty_min": 8,
+          "major_m": 1277,
+          "minor_m": 702
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 174,
+          "time_uncertainty_min": 8,
+          "major_m": 1634,
+          "minor_m": 791
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "lat": 49.758,
+      "lon": 23.75,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 42,
+          "time_uncertainty_min": 5,
+          "major_m": 1502,
+          "minor_m": 623
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 33,
+          "capture_min": 35,
+          "time_uncertainty_min": 5,
+          "major_m": 1582,
+          "minor_m": 942
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 68,
+          "capture_min": 87,
+          "time_uncertainty_min": 6,
+          "major_m": 1145,
+          "minor_m": 779
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 103,
+          "time_uncertainty_min": 6,
+          "major_m": 1741,
+          "minor_m": 730
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1787,
+          "minor_m": 863
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 136,
+          "time_uncertainty_min": 7,
+          "major_m": 1116,
+          "minor_m": 845
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 169,
+          "time_uncertainty_min": 8,
+          "major_m": 1508,
+          "minor_m": 739
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 172,
+          "time_uncertainty_min": 8,
+          "major_m": 1577,
+          "minor_m": 677
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "lat": 49.758,
+      "lon": 23.792,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 23,
+          "capture_min": 50,
+          "time_uncertainty_min": 5,
+          "major_m": 1502,
+          "minor_m": 609
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 33,
+          "capture_min": 47,
+          "time_uncertainty_min": 5,
+          "major_m": 1644,
+          "minor_m": 842
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 76,
+          "time_uncertainty_min": 6,
+          "major_m": 1676,
+          "minor_m": 714
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 73,
+          "capture_min": 80,
+          "time_uncertainty_min": 6,
+          "major_m": 1530,
+          "minor_m": 704
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 107,
+          "capture_min": 117,
+          "time_uncertainty_min": 7,
+          "major_m": 1160,
+          "minor_m": 659
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 119,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1625,
+          "minor_m": 830
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 150,
+          "capture_min": 175,
+          "time_uncertainty_min": 8,
+          "major_m": 1574,
+          "minor_m": 926
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 174,
+          "time_uncertainty_min": 8,
+          "major_m": 1726,
+          "minor_m": 819
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "lat": 49.758,
+      "lon": 23.834,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 20,
+          "capture_min": 38,
+          "time_uncertainty_min": 5,
+          "major_m": 1273,
+          "minor_m": 891
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 55,
+          "time_uncertainty_min": 5,
+          "major_m": 1257,
+          "minor_m": 619
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 66,
+          "time_uncertainty_min": 6,
+          "major_m": 1272,
+          "minor_m": 738
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 73,
+          "capture_min": 78,
+          "time_uncertainty_min": 6,
+          "major_m": 1569,
+          "minor_m": 693
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 108,
+          "capture_min": 109,
+          "time_uncertainty_min": 7,
+          "major_m": 1737,
+          "minor_m": 829
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 118,
+          "capture_min": 119,
+          "time_uncertainty_min": 7,
+          "major_m": 1799,
+          "minor_m": 892
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 153,
+          "capture_min": 169,
+          "time_uncertainty_min": 8,
+          "major_m": 1704,
+          "minor_m": 680
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 169,
+          "capture_min": 187,
+          "time_uncertainty_min": 8,
+          "major_m": 1126,
+          "minor_m": 901
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "lat": 49.758,
+      "lon": 23.876,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 39,
+          "time_uncertainty_min": 5,
+          "major_m": 1278,
+          "minor_m": 892
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 46,
+          "time_uncertainty_min": 5,
+          "major_m": 1192,
+          "minor_m": 833
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 64,
+          "capture_min": 81,
+          "time_uncertainty_min": 6,
+          "major_m": 1115,
+          "minor_m": 803
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 88,
+          "time_uncertainty_min": 6,
+          "major_m": 1288,
+          "minor_m": 641
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 106,
+          "capture_min": 126,
+          "time_uncertainty_min": 7,
+          "major_m": 1508,
+          "minor_m": 856
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 120,
+          "capture_min": 147,
+          "time_uncertainty_min": 7,
+          "major_m": 1249,
+          "minor_m": 730
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 154,
+          "capture_min": 165,
+          "time_uncertainty_min": 8,
+          "major_m": 1797,
+          "minor_m": 830
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 170,
+          "capture_min": 170,
+          "time_uncertainty_min": 8,
+          "major_m": 1428,
+          "minor_m": 753
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "lat": 49.758,
+      "lon": 23.918,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 25,
+          "time_uncertainty_min": 5,
+          "major_m": 1712,
+          "minor_m": 773
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 31,
+          "capture_min": 51,
+          "time_uncertainty_min": 5,
+          "major_m": 1482,
+          "minor_m": 673
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 71,
+          "time_uncertainty_min": 6,
+          "major_m": 1485,
+          "minor_m": 745
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 100,
+          "time_uncertainty_min": 6,
+          "major_m": 1585,
+          "minor_m": 786
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 108,
+          "capture_min": 122,
+          "time_uncertainty_min": 7,
+          "major_m": 1359,
+          "minor_m": 779
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 119,
+          "capture_min": 142,
+          "time_uncertainty_min": 7,
+          "major_m": 1410,
+          "minor_m": 656
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 157,
+          "capture_min": 183,
+          "time_uncertainty_min": 8,
+          "major_m": 1536,
+          "minor_m": 603
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 162,
+          "capture_min": 173,
+          "time_uncertainty_min": 8,
+          "major_m": 1463,
+          "minor_m": 700
+        }
+      ]
+    },
+    {
+      "id": "C38",
+      "lat": 49.758,
+      "lon": 23.96,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 19,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1677,
+          "minor_m": 946
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 33,
+          "capture_min": 43,
+          "time_uncertainty_min": 5,
+          "major_m": 1230,
+          "minor_m": 852
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 68,
+          "capture_min": 82,
+          "time_uncertainty_min": 6,
+          "major_m": 1231,
+          "minor_m": 908
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 74,
+          "capture_min": 88,
+          "time_uncertainty_min": 6,
+          "major_m": 1232,
+          "minor_m": 772
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 113,
+          "time_uncertainty_min": 7,
+          "major_m": 1346,
+          "minor_m": 681
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 120,
+          "capture_min": 144,
+          "time_uncertainty_min": 7,
+          "major_m": 1510,
+          "minor_m": 889
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 154,
+          "capture_min": 160,
+          "time_uncertainty_min": 8,
+          "major_m": 1437,
+          "minor_m": 874
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 170,
+          "time_uncertainty_min": 8,
+          "major_m": 1550,
+          "minor_m": 607
+        }
+      ]
+    },
+    {
+      "id": "C39",
+      "lat": 49.758,
+      "lon": 24.002,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 22,
+          "capture_min": 35,
+          "time_uncertainty_min": 5,
+          "major_m": 1488,
+          "minor_m": 665
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 35,
+          "capture_min": 63,
+          "time_uncertainty_min": 5,
+          "major_m": 1610,
+          "minor_m": 927
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 74,
+          "time_uncertainty_min": 6,
+          "major_m": 1295,
+          "minor_m": 721
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 78,
+          "capture_min": 90,
+          "time_uncertainty_min": 6,
+          "major_m": 1649,
+          "minor_m": 785
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 106,
+          "capture_min": 131,
+          "time_uncertainty_min": 7,
+          "major_m": 1678,
+          "minor_m": 772
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 124,
+          "capture_min": 139,
+          "time_uncertainty_min": 7,
+          "major_m": 1558,
+          "minor_m": 785
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 159,
+          "time_uncertainty_min": 8,
+          "major_m": 1301,
+          "minor_m": 655
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 168,
+          "capture_min": 181,
+          "time_uncertainty_min": 8,
+          "major_m": 1766,
+          "minor_m": 647
+        }
+      ]
+    },
+    {
+      "id": "C40",
+      "lat": 49.758,
+      "lon": 24.044,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 37,
+          "time_uncertainty_min": 5,
+          "major_m": 1579,
+          "minor_m": 644
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 32,
+          "capture_min": 32,
+          "time_uncertainty_min": 5,
+          "major_m": 1381,
+          "minor_m": 821
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 82,
+          "time_uncertainty_min": 6,
+          "major_m": 1648,
+          "minor_m": 939
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 96,
+          "time_uncertainty_min": 6,
+          "major_m": 1384,
+          "minor_m": 632
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 126,
+          "time_uncertainty_min": 7,
+          "major_m": 1394,
+          "minor_m": 674
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 121,
+          "capture_min": 147,
+          "time_uncertainty_min": 7,
+          "major_m": 1552,
+          "minor_m": 787
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 174,
+          "time_uncertainty_min": 8,
+          "major_m": 1562,
+          "minor_m": 887
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 166,
+          "capture_min": 185,
+          "time_uncertainty_min": 8,
+          "major_m": 1794,
+          "minor_m": 902
+        }
+      ]
+    },
+    {
+      "id": "C41",
+      "lat": 49.785,
+      "lon": 23.75,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 19,
+          "capture_min": 41,
+          "time_uncertainty_min": 5,
+          "major_m": 1532,
+          "minor_m": 695
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 29,
+          "capture_min": 39,
+          "time_uncertainty_min": 5,
+          "major_m": 1203,
+          "minor_m": 810
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 66,
+          "capture_min": 84,
+          "time_uncertainty_min": 6,
+          "major_m": 1424,
+          "minor_m": 639
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 79,
+          "capture_min": 101,
+          "time_uncertainty_min": 6,
+          "major_m": 1156,
+          "minor_m": 618
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 133,
+          "time_uncertainty_min": 7,
+          "major_m": 1121,
+          "minor_m": 939
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 117,
+          "capture_min": 125,
+          "time_uncertainty_min": 7,
+          "major_m": 1621,
+          "minor_m": 939
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 155,
+          "time_uncertainty_min": 8,
+          "major_m": 1104,
+          "minor_m": 656
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 170,
+          "capture_min": 188,
+          "time_uncertainty_min": 8,
+          "major_m": 1362,
+          "minor_m": 642
+        }
+      ]
+    },
+    {
+      "id": "C42",
+      "lat": 49.785,
+      "lon": 23.792,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 21,
+          "capture_min": 45,
+          "time_uncertainty_min": 5,
+          "major_m": 1693,
+          "minor_m": 710
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 45,
+          "time_uncertainty_min": 5,
+          "major_m": 1350,
+          "minor_m": 747
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 63,
+          "capture_min": 65,
+          "time_uncertainty_min": 6,
+          "major_m": 1764,
+          "minor_m": 727
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 76,
+          "time_uncertainty_min": 6,
+          "major_m": 1416,
+          "minor_m": 694
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 137,
+          "time_uncertainty_min": 7,
+          "major_m": 1662,
+          "minor_m": 708
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 118,
+          "capture_min": 145,
+          "time_uncertainty_min": 7,
+          "major_m": 1201,
+          "minor_m": 911
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 153,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1341,
+          "minor_m": 737
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 162,
+          "capture_min": 186,
+          "time_uncertainty_min": 8,
+          "major_m": 1255,
+          "minor_m": 930
+        }
+      ]
+    },
+    {
+      "id": "C43",
+      "lat": 49.785,
+      "lon": 23.834,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 38,
+          "time_uncertainty_min": 5,
+          "major_m": 1290,
+          "minor_m": 900
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 50,
+          "time_uncertainty_min": 5,
+          "major_m": 1484,
+          "minor_m": 708
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 91,
+          "time_uncertainty_min": 6,
+          "major_m": 1192,
+          "minor_m": 749
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 79,
+          "capture_min": 89,
+          "time_uncertainty_min": 6,
+          "major_m": 1493,
+          "minor_m": 933
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 110,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1183,
+          "minor_m": 902
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 125,
+          "capture_min": 151,
+          "time_uncertainty_min": 7,
+          "major_m": 1360,
+          "minor_m": 645
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 151,
+          "capture_min": 155,
+          "time_uncertainty_min": 8,
+          "major_m": 1792,
+          "minor_m": 695
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 162,
+          "capture_min": 166,
+          "time_uncertainty_min": 8,
+          "major_m": 1738,
+          "minor_m": 644
+        }
+      ]
+    },
+    {
+      "id": "C44",
+      "lat": 49.785,
+      "lon": 23.876,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 19,
+          "capture_min": 43,
+          "time_uncertainty_min": 5,
+          "major_m": 1113,
+          "minor_m": 677
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 1,
+          "reliability": 0.8,
+          "event_min": 34,
+          "capture_min": 47,
+          "time_uncertainty_min": 5,
+          "major_m": 1701,
+          "minor_m": 912
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 67,
+          "capture_min": 78,
+          "time_uncertainty_min": 6,
+          "major_m": 1360,
+          "minor_m": 822
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": null,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 86,
+          "time_uncertainty_min": 6,
+          "major_m": 1211,
+          "minor_m": 884
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 134,
+          "time_uncertainty_min": 7,
+          "major_m": 1421,
+          "minor_m": 832
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 117,
+          "capture_min": 145,
+          "time_uncertainty_min": 7,
+          "major_m": 1342,
+          "minor_m": 894
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 176,
+          "time_uncertainty_min": 8,
+          "major_m": 1255,
+          "minor_m": 758
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 167,
+          "capture_min": 174,
+          "time_uncertainty_min": 8,
+          "major_m": 1628,
+          "minor_m": 876
+        }
+      ]
+    },
+    {
+      "id": "C45",
+      "lat": 49.785,
+      "lon": 23.918,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 22,
+          "capture_min": 36,
+          "time_uncertainty_min": 5,
+          "major_m": 1680,
+          "minor_m": 834
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 35,
+          "capture_min": 50,
+          "time_uncertainty_min": 5,
+          "major_m": 1130,
+          "minor_m": 769
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 62,
+          "capture_min": 69,
+          "time_uncertainty_min": 6,
+          "major_m": 1724,
+          "minor_m": 700
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 77,
+          "capture_min": 101,
+          "time_uncertainty_min": 6,
+          "major_m": 1171,
+          "minor_m": 813
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 105,
+          "capture_min": 117,
+          "time_uncertainty_min": 7,
+          "major_m": 1166,
+          "minor_m": 727
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 117,
+          "capture_min": 121,
+          "time_uncertainty_min": 7,
+          "major_m": 1437,
+          "minor_m": 914
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 152,
+          "capture_min": 154,
+          "time_uncertainty_min": 8,
+          "major_m": 1742,
+          "minor_m": 932
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 169,
+          "capture_min": 194,
+          "time_uncertainty_min": 8,
+          "major_m": 1426,
+          "minor_m": 913
+        }
+      ]
+    },
+    {
+      "id": "C46",
+      "lat": 49.785,
+      "lon": 23.96,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 19,
+          "time_uncertainty_min": 5,
+          "major_m": 1586,
+          "minor_m": 782
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 30,
+          "capture_min": 57,
+          "time_uncertainty_min": 5,
+          "major_m": 1467,
+          "minor_m": 778
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 68,
+          "capture_min": 85,
+          "time_uncertainty_min": 6,
+          "major_m": 1665,
+          "minor_m": 873
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 76,
+          "capture_min": 102,
+          "time_uncertainty_min": 6,
+          "major_m": 1725,
+          "minor_m": 609
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 107,
+          "capture_min": 130,
+          "time_uncertainty_min": 7,
+          "major_m": 1583,
+          "minor_m": 855
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 123,
+          "capture_min": 134,
+          "time_uncertainty_min": 7,
+          "major_m": 1103,
+          "minor_m": 655
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 158,
+          "capture_min": 173,
+          "time_uncertainty_min": 8,
+          "major_m": 1678,
+          "minor_m": 657
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 164,
+          "capture_min": 185,
+          "time_uncertainty_min": 8,
+          "major_m": 1395,
+          "minor_m": 949
+        }
+      ]
+    },
+    {
+      "id": "C47",
+      "lat": 49.785,
+      "lon": 24.002,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 18,
+          "capture_min": 40,
+          "time_uncertainty_min": 5,
+          "major_m": 1137,
+          "minor_m": 847
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 46,
+          "time_uncertainty_min": 5,
+          "major_m": 1463,
+          "minor_m": 642
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 66,
+          "capture_min": 89,
+          "time_uncertainty_min": 6,
+          "major_m": 1712,
+          "minor_m": 671
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 75,
+          "capture_min": 98,
+          "time_uncertainty_min": 6,
+          "major_m": 1283,
+          "minor_m": 928
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 0,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 127,
+          "time_uncertainty_min": 7,
+          "major_m": 1200,
+          "minor_m": 887
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 120,
+          "capture_min": 132,
+          "time_uncertainty_min": 7,
+          "major_m": 1377,
+          "minor_m": 756
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": null,
+          "reliability": 0.905,
+          "event_min": 158,
+          "capture_min": 174,
+          "time_uncertainty_min": 8,
+          "major_m": 1202,
+          "minor_m": 856
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 0,
+          "reliability": 0.905,
+          "event_min": 163,
+          "capture_min": 171,
+          "time_uncertainty_min": 8,
+          "major_m": 1528,
+          "minor_m": 875
+        }
+      ]
+    },
+    {
+      "id": "C48",
+      "lat": 49.785,
+      "lon": 24.044,
+      "size_m": 2400,
+      "records": [
+        {
+          "id": "E1_1",
+          "group": "GNSS",
+          "state": null,
+          "reliability": 0.8,
+          "event_min": 17,
+          "capture_min": 19,
+          "time_uncertainty_min": 5,
+          "major_m": 1199,
+          "minor_m": 814
+        },
+        {
+          "id": "E1_2",
+          "group": "GNSS",
+          "state": 0,
+          "reliability": 0.8,
+          "event_min": 28,
+          "capture_min": 42,
+          "time_uncertainty_min": 5,
+          "major_m": 1354,
+          "minor_m": 944
+        },
+        {
+          "id": "E2_1",
+          "group": "WiFi",
+          "state": 0,
+          "reliability": 0.8350000000000001,
+          "event_min": 65,
+          "capture_min": 72,
+          "time_uncertainty_min": 6,
+          "major_m": 1231,
+          "minor_m": 651
+        },
+        {
+          "id": "E2_2",
+          "group": "WiFi",
+          "state": 1,
+          "reliability": 0.8350000000000001,
+          "event_min": 80,
+          "capture_min": 83,
+          "time_uncertainty_min": 6,
+          "major_m": 1259,
+          "minor_m": 930
+        },
+        {
+          "id": "E3_1",
+          "group": "Bluetooth",
+          "state": 1,
+          "reliability": 0.8700000000000001,
+          "event_min": 112,
+          "capture_min": 133,
+          "time_uncertainty_min": 7,
+          "major_m": 1642,
+          "minor_m": 711
+        },
+        {
+          "id": "E3_2",
+          "group": "Bluetooth",
+          "state": null,
+          "reliability": 0.8700000000000001,
+          "event_min": 119,
+          "capture_min": 143,
+          "time_uncertainty_min": 7,
+          "major_m": 1435,
+          "minor_m": 726
+        },
+        {
+          "id": "E4_1",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 157,
+          "capture_min": 172,
+          "time_uncertainty_min": 8,
+          "major_m": 1536,
+          "minor_m": 646
+        },
+        {
+          "id": "E4_2",
+          "group": "App",
+          "state": 1,
+          "reliability": 0.905,
+          "event_min": 165,
+          "capture_min": 177,
+          "time_uncertainty_min": 8,
+          "major_m": 1317,
+          "minor_m": 694
+        }
+      ]
+    }
+  ]
+}
