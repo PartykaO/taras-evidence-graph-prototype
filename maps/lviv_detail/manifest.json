@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "crs": "WGS84",
+  "coverage": "Partial detailed settlement polygons; not comprehensive. Historical state-road lines only.",
+  "files": [
+    {
+      "file": "lviv_central.geojson",
+      "sha": "bd5da5cfada5ca18585a52e4e48272bd37f7aba4",
+      "count": 40,
+      "sources": [
+        {
+          "n": "lvivska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.lvivska_miska_hromada.geojson",
+          "sha": "ea29eea927c17d1a79384483ee06f239c65c856d",
+          "count": 16
+        },
+        {
+          "n": "pustomytivska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.pustomytivska_miska_hromada.geojson",
+          "sha": "2d4e4c0564be99d77a999767c89a83a42d18539f",
+          "count": 2
+        },
+        {
+          "n": "sokilnytska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.sokilnytska_silska_hromada.geojson",
+          "sha": "799df13c2791ac6698e1bc1d65d296468f6266f6",
+          "count": 1
+        },
+        {
+          "n": "obroshynska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.obroshynska_silska_hromada.geojson",
+          "sha": "4d159a3b484bddf7c048b560e2143be5d40150ba",
+          "count": 3
+        },
+        {
+          "n": "zymnovodivska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.zymnovodivska_silska_hromada.geojson",
+          "sha": "518ab87eb5889944eb0251454a51e49a39bcd7bc",
+          "count": 4
+        },
+        {
+          "n": "solonkivska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.solonkivska_silska_hromada.geojson",
+          "sha": "5832b91a8eb6e7987127c0c6ce8b1026d72d39a6",
+          "count": 5
+        },
+        {
+          "n": "murovanska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.murovanska_silska_hromada.geojson",
+          "sha": "48f944d6a41567e97379acd7f1abbbcf7cc8148f",
+          "count": 0
+        },
+        {
+          "n": "davydivska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.davydivska_silska_hromada.geojson",
+          "sha": "f4a87f3ac8fb0d246f366a6c8495645b572a1e06",
+          "count": 9
+        }
+      ],
+      "levels": {
+        "9": 33,
+        "10": 7
+      }
+    },
+    {
+      "file": "district_centres.geojson",
+      "sha": "c298492812c7d0423a8c515b529a53fa1a7485cd",
+      "count": 100,
+      "sources": [
+        {
+          "n": "chervonohradska_miska_hromada",
+          "path": "geodata/lvivska_oblast.sheptytskyy_rayon.chervonohradska_miska_hromada.geojson",
+          "sha": "3ded38b7ec02c825269b9133a0ff929f8366aff6",
+          "count": 3
+        },
+        {
+          "n": "zolochivska_miska_hromada",
+          "path": "geodata/lvivska_oblast.zolochivskyy_rayon.zolochivska_miska_hromada.geojson",
+          "sha": "dd88e9a3d7775e5eb483530f25f3c0dc9e363beb",
+          "count": 7
+        },
+        {
+          "n": "yavorivska_miska_hromada",
+          "path": "geodata/lvivska_oblast.yavorivskyy_rayon.yavorivska_miska_hromada.geojson",
+          "sha": "fcf214aaf8161531f0d5f5c452cd2031f4b9be37",
+          "count": 2
+        },
+        {
+          "n": "sambirska_miska_hromada",
+          "path": "geodata/lvivska_oblast.sambirskyy_rayon.sambirska_miska_hromada.geojson",
+          "sha": "7042eb6026e442c2fe6da2548ea8a803d57c2473",
+          "count": 3
+        },
+        {
+          "n": "drohobytska_miska_hromada",
+          "path": "geodata/lvivska_oblast.drohobytskyy_rayon.drohobytska_miska_hromada.geojson",
+          "sha": "10780afc25fbaee48447e254b2d9217787706b46",
+          "count": 34
+        },
+        {
+          "n": "stryyska_miska_hromada",
+          "path": "geodata/lvivska_oblast.stryyskyy_rayon.stryyska_miska_hromada.geojson",
+          "sha": "3e20bdd36f5a8c349381ea247ca1924896e911a2",
+          "count": 35
+        },
+        {
+          "n": "slavska_selyshchna_hromada",
+          "path": "geodata/lvivska_oblast.stryyskyy_rayon.slavska_selyshchna_hromada.geojson",
+          "sha": "de0a75d428ec913f815d3735c160b9109f9040e9",
+          "count": 10
+        },
+        {
+          "n": "truskavetska_miska_hromada",
+          "path": "geodata/lvivska_oblast.drohobytskyy_rayon.truskavetska_miska_hromada.geojson",
+          "sha": "b09791bcf51dba4768edce1aeca30a4ac0becaf7",
+          "count": 6
+        }
+      ],
+      "levels": {
+        "9": 97,
+        "10": 3
+      }
+    },
+    {
+      "file": "lviv_outer_a.geojson",
+      "sha": "b52a113c799ce96a56fb4b5e97315ad4693cc9be",
+      "count": 19,
+      "sources": [
+        {
+          "n": "novoyarychivska_selyshchna_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.novoyarychivska_selyshchna_hromada.geojson",
+          "sha": "6e3a018d909216f642c61156190780638affe84c",
+          "count": 2
+        },
+        {
+          "n": "bibrska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.bibrska_miska_hromada.geojson",
+          "sha": "c8e20da038276769ef177cffb701178269ee3c58",
+          "count": 2
+        },
+        {
+          "n": "velykolyubinska_selyshchna_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.velykolyubinska_selyshchna_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        },
+        {
+          "n": "horodotska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.horodotska_miska_hromada.geojson",
+          "sha": "6b73ce3ea48f3ec569c693720f35ef6117233a42",
+          "count": 6
+        },
+        {
+          "n": "komarnivska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.komarnivska_miska_hromada.geojson",
+          "sha": "4d3530034d0bba8c7f4c7fa80dcb4b359b2bed5d",
+          "count": 2
+        },
+        {
+          "n": "shchyretska_selyshchna_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.shchyretska_selyshchna_hromada.geojson",
+          "sha": "9c7779e9922a06f3c190cce83292dadd8a3101fb",
+          "count": 7
+        },
+        {
+          "n": "peremyshlyanska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.peremyshlyanska_miska_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        },
+        {
+          "n": "hlynyanska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.hlynyanska_miska_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        }
+      ],
+      "levels": {
+        "9": 19
+      }
+    },
+    {
+      "file": "lviv_outer_b.geojson",
+      "sha": "130c7e5ffa895d854f1c4613e0310efe2f846c4b",
+      "count": 8,
+      "sources": [
+        {
+          "n": "pidberiztsivska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.pidberiztsivska_silska_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        },
+        {
+          "n": "kulykivska_selyshchna_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.kulykivska_selyshchna_hromada.geojson",
+          "sha": "7ee32c496a10c1f5dcc7b92beee614037a0c2d57",
+          "count": 2
+        },
+        {
+          "n": "zhovtanetska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.zhovtanetska_silska_hromada.geojson",
+          "sha": "0a655eeb87cabfc748b83887ca0aba90fc64f8e0",
+          "count": 1
+        },
+        {
+          "n": "kam_yanka_buzka_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.kam_yanka_buzka_miska_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        },
+        {
+          "n": "zhovkivska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.zhovkivska_miska_hromada.geojson",
+          "sha": "9cf76afb4ce3cac4b82b8da7eb9675639989abe8",
+          "count": 2
+        },
+        {
+          "n": "rava_ruska_miska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.rava_ruska_miska_hromada.geojson",
+          "sha": "599a90076ba6df1b25eea6d87e0c3f39c5ddf4f1",
+          "count": 3
+        },
+        {
+          "n": "dobrosynsko_maherivska_silska_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.dobrosynsko_maherivska_silska_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        },
+        {
+          "n": "velykolyubinska_selyshchna_hromada",
+          "path": "geodata/lvivska_oblast.lvivskyy_rayon.velykolyubinska_selyshchna_hromada.geojson",
+          "error": "NOT_FOUND: Error code: NOT_FOUND; Error: GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.",
+          "count": 0
+        }
+      ],
+      "levels": {
+        "9": 8
+      }
+    },
+    {
+      "file": "roads_2017.geojson",
+      "sha": "9ad16f8d7b14f172133258f21019b05ad0981015",
+      "count": 71,
+      "sources": null,
+      "levels": {
+        "roads": 71
+      }
+    }
+  ],
+  "source": "https://github.com/darmat1/ukraine-geo-data",
+  "license": "ODbL-1.0 for administrative data; CC-BY-4.0 for road layer",
+  "note": "Original source geometries retained in detailed files; names may reflect source dates. No synthetic geodata added."
+}
